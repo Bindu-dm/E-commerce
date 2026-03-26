@@ -1,2 +1,2 @@
-cd C:\Automation\myworkspaces\seleniumwebdriver\OpencartV121
-mvn test
+cd C:\Users\Bindu DM\eclipse-workspace\OC\E-commerce
+mvn clean test
